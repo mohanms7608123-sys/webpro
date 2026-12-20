@@ -1,0 +1,101 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Creative Studio</title> 
+ 
+ 
+<style> 
+* { box-sizing: border-box; } 
+body { 
+margin: 0; 
+font-family: Arial; 
+background: #f5f3ff; 
+} 
+.hero { 
+min-height: 100vh; 
+display: flex; 
+align-items: center; 
+justify-content: space-around; 
+padding: 40px; 
+flex-wrap: wrap; 
+} 
+.content { max-width: 450px; } 
+h1 { 
+font-size: 45px; 
+background: linear-gradient(90deg, #6d28d9, #ec4899); 
+color: transparent; 
+background-clip: text; 
+} 
+p { 
+color: #555; 
+line-height: 1.6; 
+} 
+button { 
+background: #6d28d9; 
+color: white; 
+border: none; 
+padding: 13px 25px; 
+border-radius: 25px; 
+cursor: pointer; 
+} 
+button:hover { background: #ec4899; } 
+.icons { 
+font-size: 25px; 
+margin-top: 20px; 
+} 
+.art { 
+width: 300px; 
+animation: float 3s infinite ease-in-out; 
+} 
+.circle { 
+animation: rotate 6s infinite linear; 
+transform-origin: center; 
+} 
+@keyframes float { 
+50% { transform: translateY(-15px); } 
+} 
+@keyframes rotate { 
+to { transform: rotate(360deg); } 
+} 
+@media(max-width: 600px) { 
+.hero { text-align: center; } 
+h1 { font-size: 35px; } 
+.art { width: 230px; } 
+} 
+</style> 
+</head> 
+ 
+ 
+<body> 
+<section class="hero"> 
+<div class="content"> 
+<h1>Design Your Future</h1> 
+<p> 
+Explore creativity, technology and innovation. 
+Build something amazing with us! 
+</p> 
+<button>Get Started →</button> 
+<div class="icons"></div> 
+</div> 
+ 
+ 
+<svg class="art" viewBox="0 0 300 280"> 
+<circle cx="150" cy="140" r="100" fill="#ddd6fe"/> 
+<circle class="circle" cx="150" cy="140" r="115" 
+fill="none" stroke="#a78bfa" stroke-width="3" 
+stroke-dasharray="10 12"/> 
+<rect x="85" y="75" width="130" height="125" 
+rx="15" fill="#6d28d9"/> 
+<rect x="100" y="90" width="100" height="85" 
+rx="8" fill="white"/> 
+<circle cx="150" cy="125" r="20" fill="#ec4899"/> 
+<path d="M120 155 Q150 130 180 155" 
+fill="none" stroke="#6d28d9" stroke-width="6"/> 
+<path d="M150 45 L160 65 L180 70 L160 80 L150 100 L140 80 L120 70 L140 65Z" 
+fill="#f59e0b"/> 
+</svg> 
+</section> 
+ 
+ 
+</body> 
+</html>

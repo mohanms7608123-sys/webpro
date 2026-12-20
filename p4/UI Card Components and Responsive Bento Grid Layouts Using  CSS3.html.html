@@ -1,0 +1,82 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>Modern UI Cards</title> 
+<style> 
+* { box-sizing: border-box; } 
+body { 
+font-family: Arial; 
+background: #f2f2f2; 
+padding: 20px; 
+} 
+h2 { text-align: center; } 
+.grid { 
+display: grid; 
+grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); 
+gap: 20px; 
+} 
+.card { 
+background: white; 
+padding: 20px; 
+border-radius: 15px; 
+border: 1px solid #ddd; 
+box-shadow: 0 4px 12px #ccc; 
+text-align: center; 
+transition: 0.3s; 
+} 
+.card:hover { 
+transform: translateY(-5px); 
+box-shadow: 0 8px 20px #aaa; 
+} 
+button { 
+background: blue; 
+color: white; 
+padding: 10px 20px; 
+border: none; 
+border-radius: 8px; 
+cursor: pointer; 
+} 
+@media(max-width:600px) { 
+body { padding: 10px; } 
+.grid { grid-template-columns: 1fr; } 
+} 
+</style> 
+</head> 
+<body> 
+ 
+ 
+<h2>Modern Bento Grid Layout</h2> 
+ 
+ 
+<div class="grid"> 
+<div class="card"> 
+<h3>Profile Card</h3> 
+<p>spaiderman</p> 
+<p>Web Developer</p> 
+</div> 
+ 
+ 
+<div class="card"> 
+<h3>Product Card</h3> 
+<p>¿□ _ Laptop</p> 
+<p>Price: ₹50,000</p> 
+<button>Buy Now</button> 
+</div> 
+ 
+ 
+<div class="card"> 
+<h3>Pricing Card</h3> 
+<p>Premium Plan</p> 
+<h2>₹499/month</h2> 
+<button>Subscribe</button> 
+</div> 
+ 
+ 
+<div class="card"> 
+<h3>Testimonial Card</h3> 
+<p>"Excellent service and great experience!"</p> 
+<b>- Happy Customer</b> 
+</div> 
+</div> 
+</body> 
+</html>

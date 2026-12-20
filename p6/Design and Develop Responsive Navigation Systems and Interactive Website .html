@@ -1,0 +1,105 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>EduConnect</title> 
+<style> 
+* { box-sizing: border-box; } 
+body { margin: 0; font-family: Arial; background: #f4f7fc; } 
+nav { 
+background: #1746a2; color: white; padding: 18px 30px; 
+display: flex; justify-content: space-between; align-items: center; 
+} 
+.logo { font-size: 23px; font-weight: bold; } 
+.links { display: flex; align-items: center; } 
+nav a { color: white; text-decoration: none; margin: 12px; } 
+.dropdown { position: relative; } 
+.menu { 
+display: none; position: absolute; top: 25px; 
+background: white; min-width: 130px; box-shadow: 0 3px 8px #aaa; 
+} 
+.menu a { display: block; color: black; padding: 10px; margin: 0; } 
+.menu a:hover { background: #dce8ff; } 
+.dropdown:hover .menu { display: block; } 
+button { cursor: pointer; border: none; } 
+.hamburger { 
+background: white; color: #1746a2; font-size: 23px; 
+padding: 5px 12px; border-radius: 5px; 
+} 
+.sidebar { 
+position: fixed; top: 0; left: -260px; width: 250px; height: 100%; 
+background: white; padding: 25px; transition: .3s; z-index: 2; 
+box-shadow: 2px 0 10px #aaa; 
+} 
+.sidebar.show { left: 0; } 
+.sidebar a { 
+display: block; color: #1746a2; text-decoration: none; 
+padding: 15px; border-bottom: 1px solid #ddd; 
+} 
+.close { float: right; background: none; font-size: 28px; } 
+.overlay { 
+display: none; position: fixed; inset: 0; 
+background: #0008; z-index: 1; 
+} 
+.overlay.show { display: block; } 
+.banner { background: #dce8ff; text-align: center; padding: 45px 15px; } 
+.banner h1 { color: #1746a2; } 
+.cards { 
+display: flex; justify-content: center; gap: 20px; 
+padding: 30px; flex-wrap: wrap; 
+} 
+.card { 
+background: white; padding: 25px; width: 220px; 
+text-align: center; border-radius: 10px; box-shadow: 0 2px 8px #ddd; 
+} 
+.card h3 { color: #1746a2; } 
+@media(max-width: 600px) { .links { display: none; } } 
+</style> 
+</head> 
+<body> 
+<nav> 
+<div class="logo">EduConnect</div> 
+<div class="links"> 
+<a href="#">Home</a> 
+<div class="dropdown"> 
+<a href="#">Courses ▼</a> 
+<div class="menu"> 
+<a href="#">Python</a> 
+<a href="#">AI & ML</a> 
+<a href="#">Web Design</a> 
+</div> 
+</div> 
+<a href="#">About</a> 
+</div> 
+<button class="hamburger" onclick="openMenu()">☰</button> 
+</nav> 
+<div class="overlay" id="overlay" onclick="closeMenu()"></div> 
+<div class="sidebar" id="side"> 
+<button class="close" onclick="closeMenu()">×</button> 
+<h2>Menu</h2> 
+<a href="#">Home</a> 
+<a href="#">Python</a> 
+<a href="#">AI & ML</a> 
+<a href="#">Web Design</a> 
+<a href="#">About</a> 
+</div> 
+<div class="banner"> 
+<h1>Welcome to EduConnect</h1> 
+<p>Learn new skills and build your future with us!</p> 
+</div> 
+<div class="cards"> 
+<div class="card"><h3>Python</h3><p>Learn Python programming.</p></div> 
+<div class="card"><h3>AI & ML</h3><p>Explore Artificial Intelligence.</p></div> 
+<div class="card"><h3>Web Design</h3><p>Create beautiful websites.</p></div> 
+</div> 
+<script> 
+function openMenu() { 
+document.getElementById("side").classList.add("show"); 
+document.getElementById("overlay").classList.add("show"); 
+} 
+function closeMenu() { 
+document.getElementById("side").classList.remove("show"); 
+document.getElementById("overlay").classList.remove("show"); 
+} 
+</script> 
+</body> 
+</html>

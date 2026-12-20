@@ -1,0 +1,66 @@
+<!DOCTYPE html> 
+<html> 
+<head> 
+<title>CSS3 Buttons</title> 
+<style> 
+body { 
+text-align: center; 
+background: #eee; 
+font-family: Arial; 
+} 
+button { 
+padding: 15px 25px; 
+margin: 15px; 
+border-radius: 10px; 
+cursor: pointer; 
+transition: 0.5s; 
+} 
+button:hover { 
+transform: scale(1.1); 
+background: purple; 
+color: white; 
+} 
+.gradient { 
+background: linear-gradient(45deg, blue, purple); 
+color: white; 
+border: none; 
+} 
+.glass { 
+background: #ffffff80; 
+backdrop-filter: blur(10px); 
+border: 1px solid white; 
+} 
+.neo { 
+background: #eee; 
+border: none; 
+box-shadow: 5px 5px 10px #aaa, -5px -5px 10px white; 
+} 
+.outline { 
+background: transparent; 
+border: 2px solid blue; 
+color: blue; 
+} 
+.animation { 
+animation: glow 1s infinite alternate; 
+} 
+@keyframes glow { 
+from { box-shadow: 0 0 2px blue; } 
+to { box-shadow: 0 0 15px blue; } 
+} 
+</style> 
+</head> 
+<body> 
+ 
+ 
+<h2>Interactive CSS3 Buttons</h2> 
+ 
+ 
+<button class="gradient">Gradient</button> 
+<button class="glass">Glassmorphism</button> 
+<button class="neo">Neumorphism</button> 
+<button class="outline">Outline</button> 
+<button class="animation">Animation</button> 
+ 
+ 
+</body> 
+</html>
